@@ -1,4 +1,8 @@
 # Assignment 1
+## Rules
+- Compress each pixel one at a time.
+- The compression must be lossless (you get back exactly what went in).
+- Limited to 256 arithmetic coding contexts.
 
 ## Approach
 
